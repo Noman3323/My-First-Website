@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Travel Blog</title>
+    <style>
+      #moretext {
+        display: none;
+        a {
+          color: blue;
+          cursor: pointer;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <p>
+        <b>Welcome to my Travel Blog.</b> Lorem ipsum dolor sit amet consectetur
+        adipisicing elit. Sint fugit, accusantium omnis, eaque ipsam soluta
+        porro nemo aperiam nihil dignissimos est hic vel corporis, autem dolor!
+        Corporis repudiandae rem vero? Aperiam voluptates nam non ab ea
+        necessitatibus nulla consequuntur quis, voluptate accusantium aliquam.
+        Ipsum quod sint fugiat vitae facere! Ducimus nam magnam similique
+        numquam velit ratione voluptatum, consectetur adipisci. Necessitatibus.
+        In voluptates perspiciatis blanditiis dolorem, eius quibusdam sit itaque
+        tempore dignissimos corporis! Ex reprehenderit similique pariatur nam.
+        Facilis at, cumque deleniti natus rerum accusamus, id dignissimos
+        exercitationem reprehenderit quidem dicta. Culpa tempore suscipit esse
+        ipsum, blanditiis ducimus nesciunt cupiditate! Nam repellat mollitia,
+        explicabo delectus perspiciatis animi libero sit aut porro quaerat odio
+        tempora possimus ad est! Possimus vel reiciendis id! Voluptatum, iusto?
+        <span id="moretext" style="display: none">
+          Quasi eos minus quibusdam magni fugit cupiditate repellendus veritatis
+          culpa. Perferendis unde aperiam quasi est obcaecati itaque id aliquam,
+          maxime harum similique doloremque ab hic! Quae, quo sit. Hic
+          necessitatibus nemo est veniam animi asperiores ullam impedit sint?
+          Illum blanditiis totam adipisci quae. Aut, necessitatibus consequatur!
+          Ex blanditiis voluptas aut, iure voluptate eum numquam facere. Nam,
+          velit consequuntur? Earum voluptatem beatae quaerat ab doloribus, eum
+          dolore assumenda blanditiis aspernatur iusto at deserunt molestias
+          corporis veritatis. Aut neque autem qui nisi mollitia laborum culpa et
+          commodi cupiditate, voluptate aliquid. Voluptas totam voluptates
+          itaque enim quis. Odio obcaecati adipisci qui dolorem quos facere
+          deserunt temporibus ipsum eaque beatae consectetur officiis voluptas
+          modi amet repellendus sapiente quam, fuga mollitia necessitatibus.
+          Consequuntur. Dolore aliquid nam eveniet numquam nulla perferendis
+          quam necessitatibus culpa optio, quidem labore rerum magni suscipit
+          quis ex quae recusandae incidunt repellat, ratione est pariatur earum
+          molestiae. Numquam, dicta assumenda? Dolore quidem aspernatur tenetur
+          nam consectetur numquam ea nisi voluptates esse dolor blanditiis
+          ratione mollitia eos quis modi, itaque quos corrupti pariatur
+          excepturi, libero nesciunt. Minima reiciendis dolore cupiditate.
+          Perspiciatis. <b>What I bought?</b>
+        </span>
+        <a href="javascript:void(0)" id="toggleBtn" onclick="toggleText()"
+          >Read More</a
+        >
+      </p>
+    </div>
+    <ol>
+      <li>
+        Pizza <br />
+        <img src="Images/Pizza.jpg" alt="" height="400px" width="400px" />
+      </li>
+      <li>
+        Burger <br />
+        <img src="Images/Burger.jpg" alt="" height="400px" width="400px" />
+      </li>
+      <li>
+        Juice <br />
+        <img src="Images/Juice.jpg" alt="" height="400px" width="400px" />
+      </li>
+      <li>Salad</li>
+      <li>Ice Cream</li>
+      <li>Chocolate</li>
+      <li>Coffee</li>
+    </ol>
+
+    <span>My Favourite Food</span>
+    <ul>
+      <li>Pizza</li>
+      <li>Burger</li>
+      <li>Juice</li>
+    </ul>
+
+    <a
+      href="https://www.youtube.com/shorts/txlPcBy71Ts?feature=share"
+      target="_blank"
+      >Here is Burger Video</a
+    >
+    <br />
+
+    <script>
+      function toggleText() {
+        const moreText = document.getElementById("moretext");
+        const toggleBtn = document.getElementById("toggleBtn");
+
+        if (moreText.style.display === "none") {
+          moreText.style.display = "inline";
+          toggleBtn.textContent = "Read Less";
+        } else {
+          moreText.style.display = "none";
+          toggleBtn.textContent = "Read More";
+        }
+      }
+    </script>
+  </body>
+</html>

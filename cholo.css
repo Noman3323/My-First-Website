@@ -1,0 +1,42 @@
+   #Features {
+        background-color: rgb(238, 147, 144);
+        opacity: 0.6;
+        font-weight: bolder;
+        border: 2px solid green;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 20px;
+      }
+
+      #Features h1 {
+        text-align: center;
+        color: black;
+      }
+      #Features ol {
+        font-size: x-large;
+        color: black;
+      }
+
+      .Sign-up {
+        background-color: lightgreen;
+        opacity: 0.6;
+        border: 2px solid green;
+        border-radius: 10px;
+        margin: 20px;
+        padding: 20px;
+      }
+        .Sign-up h1 {
+            text-align: center;
+            color: black;
+        }
+        #name, #email, #number, #password {
+            width: 50%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(Cholo-bg-1.png);
+        }
